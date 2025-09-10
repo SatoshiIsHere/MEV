@@ -1,0 +1,50 @@
+[package]
+name = "sui_mev_bot"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "sui_mev_bot"
+path = "src/main.rs"
+
+[[bin]]
+name = "simple_test"
+path = "src/simple_test.rs"
+
+[dependencies]
+sui-sdk = { git = "https://github.com/MystenLabs/sui.git", branch = "testnet" }
+sui-types = { git = "https://github.com/MystenLabs/sui.git", branch = "testnet" }
+sui-json-rpc-types = { git = "https://github.com/MystenLabs/sui.git", branch = "testnet" }
+sui-keys = { git = "https://github.com/MystenLabs/sui.git", branch = "testnet" }
+
+tokio = { version = "1.0", features = ["full"] }
+futures = "0.3"
+
+reqwest = { version = "0.11", features = ["json"] }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1.0"
+thiserror = "1.0"
+
+chrono = { version = "0.4", features = ["serde"] }
+
+tokio-tungstenite = "0.20"
+tokio-tungstenite = { version = "0.20", features = ["native-tls"] }
+
+num-bigint = "0.4"
+num-traits = "0.2"
+
+rand = "0.8"
+
+hex = "0.4"
+base64 = "0.21"
+
+dotenv = "0.15"
+
+bcs = "0.1"
+
+shared-crypto = { git = "https://github.com/MystenLabs/sui.git", branch = "testnet" }

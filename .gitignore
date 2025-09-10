@@ -1,0 +1,6 @@
+.cursor 
+build/
+target/
+.env
+cetus-sdk/node_modules
+.tool-versions
