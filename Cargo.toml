@@ -32,8 +32,9 @@ thiserror = "1.0"
 
 chrono = { version = "0.4", features = ["serde"] }
 
-tokio-tungstenite = "0.20"
 tokio-tungstenite = { version = "0.20", features = ["native-tls"] }
+futures-util = "0.3"
+url = "2.4"
 
 num-bigint = "0.4"
 num-traits = "0.2"
