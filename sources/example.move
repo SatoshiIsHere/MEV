@@ -1,4 +1,4 @@
-module sui_mev::example {
+module example::example {
     use sui::coin::{Self, Coin, TreasuryCap};
 
     public struct EXAMPLE has drop {}
