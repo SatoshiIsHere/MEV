@@ -1,12 +1,5 @@
 [package]
-name = "sui_mev_strategy"
-version = "0.1.0"
-edition = "2024.beta"
-
-[dependencies]
-Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/testnet" }
+name = "example"
 
 [addresses]
-sui_mev = "0x0"
-std = "0x1"
-sui = "0x2"
+example = "0x0"
