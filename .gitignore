@@ -4,3 +4,4 @@ target/
 .env
 cetus-sdk/node_modules
 .tool-versions
+ton
